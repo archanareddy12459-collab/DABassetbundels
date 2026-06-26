@@ -1,0 +1,14 @@
+resources:
+  jobs:
+    New_Job_2026_06_26_21_52_47:
+      name: New Job 2026-06-26 21:52:47
+      tasks:
+        - task_key: select_information_schema
+          notebook_task:
+            notebook_path: ../../src/notebook/notebook1.ipynb
+            base_parameters:
+              catalog_name: ${var.catalog_name}
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED

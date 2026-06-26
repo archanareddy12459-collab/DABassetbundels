@@ -1,0 +1,15 @@
+resources:
+  pipelines:
+    pipeline_dab_project:
+      name: DAB_Project
+      libraries:
+        - glob:
+            include: ../../src/pipelines/Db_project/transformations/**
+      schema: default
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: ${var.catalog_name}
+      serverless: true
+      root_path: ../../src/pipelines/Db_project
